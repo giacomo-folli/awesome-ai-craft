@@ -80,6 +80,7 @@
 - [Claw Code](https://github.com/ultraworkers/claw-code) - Clean-room Python and Rust rewrite of Claude Code’s agent harness, built overnight with oh-my-codex after the March 2026 source-map leak.
 - [claurst](https://github.com/alexcode-cc/claurst) - Clean-room Rust reimplementation of Claude Code’s behavior, produced in two phases: AI-generated behavioral specifications followed by an implementation agent that did not reference the original TypeScript.
 - [Craft Anything](https://github.com/craft-anything/craft-anything) - Agent-driven application that studies how existing software works and produces clean-room or deep-mode rebuilds.
+- [open-sbsar](https://github.com/wtfmydarling/open-sbsar) - AI-assisted clean-room reimplementation of Adobe Substance 3D Engine in Rust, featuring CPU and Vulkan GPU rendering, an SBSAR writer, and open bit-level format specs obtained through black-box reverse engineering, tested on 1,388 real Substance materials.
 
 ## Parametric 3D Engineering & Simulation
 
