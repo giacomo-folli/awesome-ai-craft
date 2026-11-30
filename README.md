@@ -33,6 +33,11 @@
 - [FigCraft](https://github.com/storytold/figcraft) - Clean-room interface design and prototyping tool written in Rust as an alternative to Figma.
 - [AniCraft](https://github.com/storytold/AniCraft) - 2D animation editor written from scratch in Rust as a clean-room alternative to Adobe Animate.
 - [PdfCraft](https://github.com/storytold/pdfcraft) - High-performance PDF reader, annotator, form filler, and page organizer replacing Adobe Acrobat Pro.
+- [TextureCraft](https://github.com/storytold/texturecraft) - 3D texture painting workflow tool written in pure Rust as a clean-room alternative to Adobe Substance 3D Painter, featuring cross-seam painting, PBR material layers, and native AI agent control.
+- [MaterialCraft](https://github.com/storytold/materialcraft) - Node-based procedural material and PBR texture designer built in pure Rust as a clean-room alternative to Adobe Substance 3D Designer, featuring live 2D/3D previews and MCP integration.
+- [PhotoSplice](https://github.com/eolix/photosplice) - Desktop image editor replicating Adobe Photoshop with native PSD/PSB compatibility.
+- [TraceDraw](https://github.com/igtoth/tracedraw) - CorelDRAW-style vector editor, also available as a browser-based app.
+- [Sketch](https://github.com/michaelshimeles/sketch) - Native Rust infinite-canvas design and whiteboard app, clean-room reimplemented from Paper’s behavior using REA and Claude Code.
 
 ## Office & Productivity Suite (Microsoft Alternatives)
 
@@ -41,12 +46,15 @@
 - [WordCraft](https://github.com/storytold/wordcraft) - Clean-room word processor written in pure Rust supporting DOCX and ODT formats, designed as a fast native alternative to Microsoft Word.
 - [GridCraft](https://github.com/storytold/gridcraft) - Spreadsheet application written from scratch in Rust with formula calculation engines and XLSX import/export, replacing Microsoft Excel.
 - [DeckCraft](https://github.com/storytold/deckcraft) - Native presentation software written in Rust for crafting, styling, and presenting slide decks, replacing Microsoft PowerPoint.
+- [MailCraft](https://github.com/UCS-Care-Group/mailcraft) - Open-source clean-room mail, calendar, and contacts client in pure Rust for Microsoft 365, Outlook.com, and IMAP.
+- [MisterDiagram](https://github.com/MisterDiagram/MisterDiagram) - Clean-room, headless Rust core for Visio `.vsdx` files and ShapeSheet, with a CLI and MCP server.
 
 ## Audio & CAD Systems
 
 *Specialized engineering and audio production tools.*
 
 - [SoundCraft](https://github.com/storytold/soundcraft) - Digital audio workstation (DAW) and clean-room reimplementation of Avid Pro Tools and Adobe Audition in Rust for multi-track audio mixing and mastering.
+- [FaderFrame](https://github.com/BurningTreeC/faderframe/) - Digital audio workstation for Linux.
 - [CadCraft](https://github.com/storytold/cadcraft) - Computer-aided design and drafting application built in Rust as an open alternative to Autodesk AutoCAD.
 
 ## Core Engine & Framework
@@ -54,6 +62,7 @@
 *Underlying engine architectures and agent bridges.*
 
 - [ArtCraft](https://github.com/storytold/artcraft) - The core intentional crafting engine and unified UI framework that powers the entire Craft suite, with native Model Context Protocol (MCP) servers and JSON-RPC automation channels.
+- [Craft Launcher](https://github.com/storytold/craft-launcher) - Native desktop application manager and installer built in Rust for discovering, installing, and updating the Craft suite.
 
 ## AI-Built Software Reimplementations
 
@@ -64,8 +73,13 @@
 - [Claude's C Compiler](https://github.com/anthropics/claudes-c-compiler) - Dependency-free C compiler in Rust written by sixteen parallel Claude agents that can build the Linux kernel, though it is not validated for production use.
 - [chardet 7](https://github.com/chardet/chardet) - AI-driven rewrite of the Python character encoding detector that changed its license from LGPL to MIT and then 0BSD, a case study in contested AI clean-room relicensing.
 - [FastRender](https://github.com/wilsonzlin/fastrender) - Experimental browser engine written by thousands of parallel agents in Cursor's research on long-running autonomous coding.
+- [pgrust](https://github.com/malisper/pgrust) - Postgres-compatible database rewritten in Rust by coding agents, now passing PostgreSQL's regression suite with a new JIT-compiled query engine; still in beta.
 - [JustHTML](https://github.com/EmilStenstrom/justhtml) - Pure-Python HTML5 parser built with coding agents that passes the full html5lib test suite.
 - [justjshtml](https://github.com/simonw/justjshtml) - JavaScript port of JustHTML, produced by a coding agent and checked against the same test suite.
+- [OpenIDEA](https://github.com/openidea/openidea) - Native IDE with a Rust core that reimplements IntelliJ IDEA’s keymap, tool windows, debugger, Git, terminal, and database-client workflow.
+- [Claw Code](https://github.com/ultraworkers/claw-code) - Clean-room Python and Rust rewrite of Claude Code’s agent harness, built overnight with oh-my-codex after the March 2026 source-map leak.
+- [claurst](https://github.com/alexcode-cc/claurst) - Clean-room Rust reimplementation of Claude Code’s behavior, produced in two phases: AI-generated behavioral specifications followed by an implementation agent that did not reference the original TypeScript.
+- [Craft Anything](https://github.com/craft-anything/craft-anything) - Agent-driven application that studies how existing software works and produces clean-room or deep-mode rebuilds.
 - [open-sbsar](https://github.com/wtfmydarling/open-sbsar) - AI-assisted clean-room reimplementation of Adobe Substance 3D Engine in Rust, featuring CPU and Vulkan GPU rendering, an SBSAR writer, and open bit-level format specs obtained through black-box reverse engineering, tested on 1,388 real Substance materials.
 
 ## Parametric 3D Engineering & Simulation
@@ -74,6 +88,8 @@
 
 - [SolidCraft](https://github.com/tangency-labs/solidcraft) - Open-source, parametric 3D CAD application written in pure Rust by Tangency Labs as a clean-room alternative to Dassault Systèmes SolidWorks and Autodesk Fusion 360. Features a parametric history timeline, 2D constraint solver, multi-platform runtime, STEP/IGES/STL/3MF export, and a built-in Model Context Protocol (MCP) server.
 - [FieldCraft](https://github.com/tangency-labs/fieldcraft) - Open-source multi-physics modeler and simulation workbench written from scratch in pure Rust by Tangency Labs as a clean-room alternative to Abaqus/CAE, ANSYS, and COMSOL Multiphysics. Features automated meshing, nonlinear implicit and explicit FEA, heat transfer, lattice Boltzmann CFD, and native Model Context Protocol (MCP) and CLI interfaces.
+- [BIMCraft](https://github.com/tangency-labs/bimcraft) - Clean-room building-information-modeling application in pure Rust, built as an agent-native alternative to Autodesk Revit.
+- [solidcore](https://github.com/tangency-labs/solidcore) - Safe-Rust port of NVIDIA’s SMLib B-rep kernel that powers SolidCraft, built by parallel coding agents under a shared rulebook and since extended beyond the original design.
 
 ## Game Reimplementations
 
@@ -89,6 +105,10 @@
 - [Snowboard Kids decompilation](https://github.com/cdlewis/snowboardkids-decomp) - 100% matching decompilation of Snowboard Kids (N64, 1998) using the same agent-driven approach as its sequel, with several AI models.
 - [Little Planet](https://github.com/carl0srmz/littleplanet) - Static recompilation of Sonic CD (Mega-CD, 1993) into a native PC program, built with AI assistance.
 - [Klonoa: Empire of Dreams decompilation](https://github.com/Dream-Atelier/kl-eod-decomp) - Matching decompilation of Klonoa: Empire of Dreams (GBA, 2001), in progress, with Claude Code credited in its commits.
+- [Rook](https://github.com/AsyncFinn/rook) - Rust reimplementation of the Roblox engine, validated against Studio recordings.
+- [Free Heroes IV](https://github.com/tallowmere/free-heroes4) - C++23 reimplementation of the *Heroes of Might and Magic IV* engine; requires the player’s own GOG game files.
+- [Ocarina Recomp](https://github.com/sostenesfreitas/ocarina-recomp) - Static recompilation of *The Legend of Zelda: Ocarina of Time* for native Windows play, built from a user-owned copy.
+- [OpenBattlefield2](https://github.com/Moxnatiy/OpenBattlefield2) - C++20 clean-room reimplementation of DICE’s Refractor 2 engine behind *Battlefield 2*, studied with REA and loading content from your own installed copy.
 
 ## Reverse Engineering & Agent Tooling
 
@@ -99,6 +119,7 @@
 - [GhidraMCP](https://github.com/LaurieWired/GhidraMCP) - MCP server that lets an AI model drive Ghidra.
 - [GhidrAssist](https://github.com/symgraph/GhidrAssist) - Ghidra extension that explains functions and suggests names with an LLM.
 - [decomp.wtf](https://github.com/i12bp8/decomp.wtf) - Command-line tool that lets Claude Code and similar agents decompile GameCube and Wii games you own, function by function; archived by its author in October 2026.
+- [CRAB](https://github.com/lemonadesaltbagel/crab) - MCP-powered clean-room toolkit where an observer agent studies an app as a black box and a separate implementer agent rebuilds it from a sanitized behavioral spec, with an enforced isolation boundary and audit log.
 
 ---
 
