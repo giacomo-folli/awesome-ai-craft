@@ -31,11 +31,11 @@
 - [EffectCraft](https://github.com/storytold/effectcraft) - Digital visual effects, compositing, and motion graphics suite written in Rust as an open-source alternative to Adobe After Effects.
 - [DesignCraft](https://github.com/storytold/designcraft) - Page design and typography desktop publisher built in pure Rust as a clean-room alternative to Adobe InDesign.
 - [FigCraft](https://github.com/storytold/figcraft) - Clean-room interface design and prototyping tool written in Rust as an alternative to Figma.
-- [Sketch](https://github.com/michaelshimeles/sketch) - Native Rust infinite-canvas design and whiteboard app, clean-room reimplemented from Paper’s behavior using REA and Claude Code.
 - [AniCraft](https://github.com/storytold/AniCraft) - 2D animation editor written from scratch in Rust as a clean-room alternative to Adobe Animate.
 - [PdfCraft](https://github.com/storytold/pdfcraft) - High-performance PDF reader, annotator, form filler, and page organizer replacing Adobe Acrobat Pro.
 - [TextureCraft](https://github.com/storytold/texturecraft) - 3D texture painting workflow tool written in pure Rust as a clean-room alternative to Adobe Substance 3D Painter, featuring cross-seam painting, PBR material layers, and native AI agent control.
 - [MaterialCraft](https://github.com/storytold/materialcraft) - Node-based procedural material and PBR texture designer built in pure Rust as a clean-room alternative to Adobe Substance 3D Designer, featuring live 2D/3D previews and MCP integration.
+- [Sketch](https://github.com/michaelshimeles/sketch) - Native Rust infinite-canvas design and whiteboard app, clean-room reimplemented from Paper’s behavior using REA and Claude Code.
 
 ## Office & Productivity Suite (Microsoft Alternatives)
 
