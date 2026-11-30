@@ -35,6 +35,8 @@
 - [PdfCraft](https://github.com/storytold/pdfcraft) - High-performance PDF reader, annotator, form filler, and page organizer replacing Adobe Acrobat Pro.
 - [TextureCraft](https://github.com/storytold/texturecraft) - 3D texture painting workflow tool written in pure Rust as a clean-room alternative to Adobe Substance 3D Painter, featuring cross-seam painting, PBR material layers, and native AI agent control.
 - [MaterialCraft](https://github.com/storytold/materialcraft) - Node-based procedural material and PBR texture designer built in pure Rust as a clean-room alternative to Adobe Substance 3D Designer, featuring live 2D/3D previews and MCP integration.
+- [PhotoSplice](https://github.com/eolix/photosplice) - Desktop image editor replicating Adobe Photoshop with native PSD/PSB compatibility.
+- [TraceDraw](https://github.com/igtoth/tracedraw) - CorelDRAW-style vector editor, also available as a browser-based app.
 - [Sketch](https://github.com/michaelshimeles/sketch) - Native Rust infinite-canvas design and whiteboard app, clean-room reimplemented from Paper’s behavior using REA and Claude Code.
 
 ## Office & Productivity Suite (Microsoft Alternatives)
@@ -44,12 +46,15 @@
 - [WordCraft](https://github.com/storytold/wordcraft) - Clean-room word processor written in pure Rust supporting DOCX and ODT formats, designed as a fast native alternative to Microsoft Word.
 - [GridCraft](https://github.com/storytold/gridcraft) - Spreadsheet application written from scratch in Rust with formula calculation engines and XLSX import/export, replacing Microsoft Excel.
 - [DeckCraft](https://github.com/storytold/deckcraft) - Native presentation software written in Rust for crafting, styling, and presenting slide decks, replacing Microsoft PowerPoint.
+- [MailCraft](https://github.com/UCS-Care-Group/mailcraft) - Open-source clean-room mail, calendar, and contacts client in pure Rust for Microsoft 365, Outlook.com, and IMAP.
+- [MisterDiagram](https://github.com/MisterDiagram/MisterDiagram) - Clean-room, headless Rust core for Visio `.vsdx` files and ShapeSheet, with a CLI and MCP server.
 
 ## Audio & CAD Systems
 
 *Specialized engineering and audio production tools.*
 
 - [SoundCraft](https://github.com/storytold/soundcraft) - Digital audio workstation (DAW) and clean-room reimplementation of Avid Pro Tools and Adobe Audition in Rust for multi-track audio mixing and mastering.
+- [FaderFrame](https://github.com/BurningTreeC/faderframe/) - Digital audio workstation for Linux.
 - [CadCraft](https://github.com/storytold/cadcraft) - Computer-aided design and drafting application built in Rust as an open alternative to Autodesk AutoCAD.
 
 ## Core Engine & Framework
