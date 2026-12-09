@@ -47,6 +47,7 @@
 - [CadCraft](https://github.com/storytold/cadcraft) - Computer-aided design and drafting application built in Rust as an open alternative to Autodesk AutoCAD. `status: active` `legal-risk: unverified`
 - [FaderFrame](https://github.com/BurningTreeC/faderframe/) - Digital audio workstation for Linux. `status: active` `legal-risk: low`
 - [SoundCraft](https://github.com/storytold/soundcraft) - Digital audio workstation (DAW) and clean-room reimplementation of Avid Pro Tools and Adobe Audition in Rust for multi-track audio mixing and mastering. `status: active` `legal-risk: unverified`
+- [TinyMusic](https://tinymusic.ai) - AI song generator that turns text prompts or lyrics into complete vocal or instrumental tracks, with revisions, chiptunes, sound effects, and vocal removal.
 
 ## Core Engine & Framework
  
