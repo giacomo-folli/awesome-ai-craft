@@ -47,6 +47,7 @@
 - [CadCraft](https://github.com/storytold/cadcraft) - Computer-aided design and drafting application built in Rust as an open alternative to Autodesk AutoCAD. `status: active` `legal-risk: unverified`
 - [FaderFrame](https://github.com/BurningTreeC/faderframe/) - Digital audio workstation for Linux. `status: active` `legal-risk: low`
 - [SoundCraft](https://github.com/storytold/soundcraft) - Digital audio workstation (DAW) and clean-room reimplementation of Avid Pro Tools and Adobe Audition in Rust for multi-track audio mixing and mastering. `status: active` `legal-risk: unverified`
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Core Engine & Framework
  
